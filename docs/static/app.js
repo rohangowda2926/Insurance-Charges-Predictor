@@ -1,5 +1,4 @@
-// Simple client-side prediction using hardcoded coefficients
-// This approximates the trained model for demo purposes
+// Illustrative client-side linear formula, separate from the trained Gradient Boosting API.
 
 const MODEL_COEFFICIENTS = {
   age: 256.8,
@@ -82,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
       // Show main result
       resultDiv.style.display = "block";
       resultDiv.className = "result";
-      resultDiv.textContent = `Predicted yearly charges: ${amount}`;
+      resultDiv.textContent = `Illustrative charge estimate: ${amount}`;
 
       // Derive a simple risk band from the prediction
       let band = "";
@@ -91,19 +90,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (amountNumber < 8000) {
         band = "low";
-        bandLabel = "Low risk";
+        bandLabel = "Lower estimate";
         explanation =
-          "Your predicted charges are on the lower side compared to typical policy holders.";
+          "This value falls in the lower display range of the illustrative formula.";
       } else if (amountNumber < 20000) {
         band = "medium";
-        bandLabel = "Moderate risk";
+        bandLabel = "Middle estimate";
         explanation =
-          "Your predicted charges sit in a moderate band. Lifestyle improvements may reduce future costs.";
+          "This value falls in the middle display range of the illustrative formula.";
       } else {
         band = "high";
-        bandLabel = "Higher risk";
+        bandLabel = "Higher estimate";
         explanation =
-          "Your predicted charges are relatively high. Risk factors like smoking, high BMI or age strongly influence this.";
+          "This value falls in the higher display range of the illustrative formula.";
       }
 
       // Update right-hand insight panel
@@ -119,7 +118,7 @@ document.addEventListener("DOMContentLoaded", () => {
       chipRow.innerHTML = chips.join("");
       insightText.textContent = explanation;
       insightDiv.textContent =
-        "These bands are for demonstration only and are not medical or financial advice.";
+        "This browser formula is not the trained model, an insurance quote, or a clinical risk score.";
     } catch (err) {
       console.error(err);
       resultDiv.style.display = "block";
