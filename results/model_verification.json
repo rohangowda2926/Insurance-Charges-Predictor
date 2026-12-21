@@ -1,0 +1,17 @@
+{
+  "dataset_sha256": "388eff679557d08ac19f463d025de5e0b4adc482537c8456d19934d78621fd47",
+  "model_sha256": "7fb5526e67e92624a6797b281ea818482eeec99110990aa5a831d0b45aad2532",
+  "train_rows": 1070,
+  "test_rows": 268,
+  "split_random_state": 42,
+  "baseline_median": {
+    "r2": -0.0741,
+    "mae": 8641.98,
+    "rmse": 12913.57
+  },
+  "saved_gradient_boosting": {
+    "r2": 0.8795,
+    "mae": 2402.02,
+    "rmse": 4325.87
+  }
+}
